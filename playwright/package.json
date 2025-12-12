@@ -1,0 +1,15 @@
+{
+  "name": "ai-digest-playwright",
+  "version": "1.0.0",
+  "description": "Playwright automation scripts for AI Digest",
+  "main": "notebooklm_automation.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
+

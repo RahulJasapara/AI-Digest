@@ -1,0 +1,113 @@
+.paper-viewer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.back-button {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  font-size: 16px;
+  color: #4a90e2;
+  background-color: transparent;
+  border: 1px solid #4a90e2;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.back-button:hover {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.paper-viewer-content {
+  background-color: white;
+  border-radius: 8px;
+  padding: 30px;
+}
+
+.paper-metadata {
+  margin-bottom: 40px;
+  padding-bottom: 30px;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.paper-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 16px;
+  line-height: 1.3;
+}
+
+.paper-authors {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.paper-links {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.paper-link {
+  font-size: 14px;
+  color: #4a90e2;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid #4a90e2;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.paper-link:hover {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.paper-abstract-section {
+  margin-top: 24px;
+}
+
+.paper-abstract-section h2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 12px;
+}
+
+.paper-abstract-section p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.summaries-section h2 {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.loading-message,
+.error-message {
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.loading-message {
+  background-color: #f0f7ff;
+  color: #4a90e2;
+}
+
+.error-message {
+  background-color: #ffe0e0;
+  color: #d32f2f;
+}
+

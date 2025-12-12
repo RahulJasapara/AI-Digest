@@ -1,0 +1,48 @@
+.summary-card {
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+.summary-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.summary-header h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.expand-button {
+  padding: 6px 12px;
+  font-size: 14px;
+  color: #4a90e2;
+  background-color: transparent;
+  border: 1px solid #4a90e2;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.expand-button:hover {
+  background-color: #4a90e2;
+  color: white;
+}
+
+.summary-content {
+  color: #555;
+  line-height: 1.6;
+}
+
+.summary-content p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
